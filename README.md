@@ -51,11 +51,11 @@ The dashboard (`application/views/admin/Beranda.php`) opens its own database con
 
 **Login**
 
-![Login](ss/ss1.png)
+![Login](ss/k1.jpg)
 
 **Dashboard Admin**
 
-![Dashboard Admin](ss/ss2.png)
+![Dashboard Admin](ss/k2.jpg)
 
 **Data Projects**
 
@@ -83,7 +83,7 @@ The dashboard (`application/views/admin/Beranda.php`) opens its own database con
 
 **Dashboard Leader**
 
-![Dashboard Leader](ss/ss3.png)
+![Dashboard Leader](ss/k3.jpg)
 
 
 ## Planned Improvements

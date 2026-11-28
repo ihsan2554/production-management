@@ -57,6 +57,30 @@ The dashboard (`application/views/admin/Beranda.php`) opens its own database con
 
 ![Dashboard Admin](ss/ss2.png)
 
+**Data Projects**
+
+![Dashboard Admin](ss/ss4.jpg)
+
+**Data Products**
+
+![Dashboard Admin](ss/ss5.jpg)
+
+**Planning**
+
+![Dashboard Admin](ss/ss6.jpg)
+
+**Shiftment**
+
+![Dashboard Admin](ss/ss7.jpg)
+
+**Production**
+
+![Dashboard Admin](ss/ss8.jpg)
+
+**Reports**
+
+![Dashboard Admin](ss/ss9.jpg)
+
 **Dashboard Leader**
 
 ![Dashboard Leader](ss/ss3.png)

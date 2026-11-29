@@ -2,7 +2,7 @@
 
 A web-based system for **production planning, process monitoring, and reporting** in a factory. It manages clients, projects, production plans, shifts, machines, raw materials, production reports, and warehouse summaries.
 
-Developed as a **Praktek Lapang case study** at PT Konsulindo Informatika Perdana, Universitas Pakuan. This project is a fork of the open-source system by [mrezadit](https://github.com/mrezadit), extended and maintained for this case study.
+Developed as a **Field Practice case study** at PT Konsulindo Informatika Perdana, Pakuan University. This project is a fork of an open-source system, extended and maintained for this case study.
 
 
 ## Features

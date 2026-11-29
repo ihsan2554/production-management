@@ -96,6 +96,5 @@ The dashboard (`application/views/admin/Beranda.php`) opens its own database con
 
 ## Credits
 
-- **Original system:** [mrezadit](https://github.com/mrezadit)
+- **Developed by:** Ihsan Maulana
 - **Framework:** [CodeIgniter 3](https://codeigniter.com), MIT License (see `license.txt`)
-- **Modified and extended by Ihsan Maulana:** added the Product module and dashboard chart, added COMPLETE button validation, improved the Report feature, and updated the documentation
